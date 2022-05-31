@@ -14,7 +14,7 @@ Select an application to use
 Do you wish to continue with CodeCommit? (y/N) (default is n): n
 ```
 
-# 1. Prepare assets
+## 1. Prepare assets
 
 To avoid long/failing deployment, we commit the production assets in the repository
 
@@ -32,7 +32,7 @@ Troubleshooting :
 
 -   npm install : might be needed
 
-# 2. Deploy to staging
+## 2. Deploy to staging
 
 Make sure you have eb installed and run eb init
 
@@ -51,9 +51,9 @@ eb deploy will take of (via container commands see ./.ebextensions/50_container_
 
 Troubleshooting :
 
--   you might need to dig in the [eb activity logs](https://eu-central-1.console.aws.amazon.com/elasticbeanstalk/home?region=eu-central-1#/environment/logs?applicationName=Iaso&environmentId=e-rmmcdsjkkr)
+-   you might need to dig in the [eb activity logs](https://eu-central-1.console.aws.amazon.com/elasticbeanstalk/home?region=eu-central-1##/environment/logs?applicationName=Iaso&environmentId=e-rmmcdsjkkr)
 
-# 2. Deploy to production
+## 2. Deploy to production
 
 Technically : we should merge development in master, and deploy master in production
 but for the momenent use "just deploy" to developement to prod
@@ -67,9 +67,9 @@ Check the [production](https://iaso.bluesquare.org)
 
 Troubleshooting :
 
--   you might need to dig in the [eb activity logs](https://eu-central-1.console.aws.amazon.com/elasticbeanstalk/home?region=eu-central-1#/environment/dashboard?applicationName=Iaso&environmentId=e-esgyumhrjp)
+-   you might need to dig in the [eb activity logs](https://eu-central-1.console.aws.amazon.com/elasticbeanstalk/home?region=eu-central-1##/environment/dashboard?applicationName=Iaso&environmentId=e-esgyumhrjp)
 
-# 2. Deploy to playground
+## 2. Deploy to playground
 
 For the Playground, deploy as for staging and prod for the web server, but you also need to update the
 jupyter server (using the pem file you can find on [1password](https://bluesquare.1password.com/vaults/all/allitems/6r37xbjuhzdpdeyb4ip6m53gu4))

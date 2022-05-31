@@ -53,7 +53,7 @@ Troubleshooting :
 
 -   you might need to dig in the [eb activity logs](https://eu-central-1.console.aws.amazon.com/elasticbeanstalk/home?region=eu-central-1##/environment/logs?applicationName=Iaso&environmentId=e-rmmcdsjkkr)
 
-## 2. Deploy to production
+## 3. Deploy to production
 
 Technically : we should merge development in master, and deploy master in production
 but for the momenent use "just deploy" to developement to prod
@@ -69,7 +69,7 @@ Troubleshooting :
 
 -   you might need to dig in the [eb activity logs](https://eu-central-1.console.aws.amazon.com/elasticbeanstalk/home?region=eu-central-1##/environment/dashboard?applicationName=Iaso&environmentId=e-esgyumhrjp)
 
-## 2. Deploy to playground
+## 4. Deploy to playground
 
 For the Playground, deploy as for staging and prod for the web server, but you also need to update the
 jupyter server (using the pem file you can find on [1password](https://bluesquare.1password.com/vaults/all/allitems/6r37xbjuhzdpdeyb4ip6m53gu4))

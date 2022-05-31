@@ -29,8 +29,8 @@ This is not (yet) the complete Data Model, but here are the main concepts/model 
     * Instance can be GeoTagged and/or linked to a OrgUnit
     * Note: We are moving to use Submission everywhere in the UI, but it is still in progress. please submit PR.
     * Submission cannot be done via the Iaso UI itself but through Enketo or the Mobile App.
-* `APIImport` are used to log some request from the mobile app so we can replay them in case of error. See [vector_control Readme](https://github.com/BLSQ/iaso/wiki/Vector-Control)
-* `audit.Modification` are used to keep a history of modification on some models (mainly orgunit). See [audit readme](https://github.com/BLSQ/iaso/wiki/Audit)
+* `APIImport` are used to log some request from the mobile app so we can replay them in case of error. See [vector_control wiki](https://github.com/BLSQ/iaso/wiki/Vector-Control)
+* `audit.Modification` are used to keep a history of modification on some models (mainly orgunit). See [audit wiki](https://github.com/BLSQ/iaso/wiki/Audit)
 * `Link` are used to match two OrgUnit (in different sources or not) that should be the same in the real world. Links have a confidence score indicating how much we trust that the two OrgUnit are actually the same.
 
 They are usually generated via `AlgorithmRun`, or the matching is done in a Notebook and uploaded via the API.

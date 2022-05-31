@@ -1,4 +1,4 @@
-0. Make sure everything is there
+## 0. Make sure everything is there
 
 -   run the tests
 -   check with team mates

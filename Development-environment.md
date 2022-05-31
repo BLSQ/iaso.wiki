@@ -381,6 +381,7 @@ To do so, go to ```/admin``` and setup as follow :
 Don't forget the ```/``` at the end of the urls.
 
 ### Workflow for Single Sign On as a sequence diagram
+
 ```mermaid
 sequenceDiagram
     autonumber

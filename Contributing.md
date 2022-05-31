@@ -84,7 +84,7 @@ python manage.py shell_plus --notebook
 Deployment on AWS Elastic Beanstalk
 ====================================
 
-See also [HOW-TO-DEPLOY.md](HOW-TO-DEPLOY.md)
+See also [How to deploy wiki](https://github.com/BLSQ/iaso/wiki/How-to-deploy)
 
 Running Django 3 on Elastic Beanstalk
 -------------------------------------

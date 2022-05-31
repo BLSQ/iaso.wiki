@@ -51,7 +51,7 @@ A companion mobile app for Android allow submitting Form and creating org unit.
 Form can also be filled in a web interface via the Enketo companion service. Both Iaso and Enketo need to be
 configured to work together. It is possible to run an Enketo service locally, see Enketo section below.
 
-More documentation on the Front End part is present in
-[hat/assets/README.rst](hat/assets/README.rst)
+More documentation on the [Front End](https://github.com/BLSQ/iaso/wiki/Frontend-assets) part
+
 
 

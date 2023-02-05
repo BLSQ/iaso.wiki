@@ -5,12 +5,7 @@ Here is a sample Python script to access it:
 
 ```
 import os
-import getpass
 import requests
-
-# API credentials
-USERNAME = getpass.getpass("username")
-PASSWORD = getpass.getpass("password")
 
 # API setup
 server = "https://iaso.bluesquare.org"
@@ -27,7 +22,7 @@ r = requests.post(server + "/api/token/", json=creds)
 token = r.json().get('access')
 headers = {"Authorization": "Bearer %s" % token}
 
-# request form data
+# request submissions data
 r = requests.get(instances_endpoint,
                  headers=headers)
 

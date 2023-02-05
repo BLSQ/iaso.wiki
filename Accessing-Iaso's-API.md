@@ -19,7 +19,6 @@ creds = {
     "password": PASSWORD
 }
 
-forms_endpoint = server + "/api/forms/"
 instances_endpoint = server + "/api/instances/"
 
 # get API token

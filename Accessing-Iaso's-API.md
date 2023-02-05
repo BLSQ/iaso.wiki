@@ -3,18 +3,17 @@ Iaso's API is available either at /api or at swagger/ if you prefer that format.
 
 Here is a sample Python script to access it: 
 
-`import os
+```
+import os
 import getpass
 import requests
-import pandas as pd
 
-from sqlalchemy import create_engine
 # API credentials
 USERNAME = getpass.getpass("username")
 PASSWORD = getpass.getpass("password")
 
 # API setup
-server = "https://dev.coda.go.wfp.org"
+server = "https://iaso.bluesquare.org"
 creds = {
     "username": USERNAME,
     "password": PASSWORD
@@ -33,4 +32,5 @@ headers = {"Authorization": "Bearer %s" % token}
 r = requests.get(instances_endpoint,
                  headers=headers)
 
-j = r.json()`
+j = r.json()
+```

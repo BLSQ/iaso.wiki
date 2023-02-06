@@ -1,7 +1,9 @@
 You can always access Iaso's API on your server at /api and you get a more documented version at /swagger/ 
 
 
-Here is a sample Python script to access it: 
+It's a relatively standard json based API built using the Django Rest Framework. 
+
+Here is a sample Python script showing how to fetch your list of submissions: 
 
 ```
 import os

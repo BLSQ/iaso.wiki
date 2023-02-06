@@ -1,4 +1,4 @@
-Iaso's API is available either at /api or at swagger/ if you prefer that format. 
+You can always access Iaso's API on your server at /api and you get a more documented version at /swagger/ 
 
 
 Here is a sample Python script to access it: 

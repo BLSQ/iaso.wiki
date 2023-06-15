@@ -53,7 +53,7 @@ Systems.
 Recently, we implemented case management features in Iaso, which is
 mainly the possibility to collect and store data about individuals. One
 goal will be to further develop the integration between Iaso and DHIS2
-Tracker, to allow the import and export of data linked to individuals.
+Tracker, to allow the import and export of data linked to individuals. As DHIS2 Tracker has already implemented the FHIR standard, this will ease the process of integrating both softwares.
 
 -  **FHIR**
 

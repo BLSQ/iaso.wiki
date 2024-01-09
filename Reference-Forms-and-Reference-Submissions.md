@@ -22,3 +22,9 @@ You then need to set up which forms are the reference forms for an org unit type
 
 ![CleanShot 2024-01-09 at 13 07 44@2x](https://github.com/BLSQ/iaso/assets/185797/5ed2d142-9795-472b-9dae-76928c2b2975)
 
+## On mobile
+With a version released after mid January 2024 and the correct feature flags activated for the mobile app: 
+![CleanShot 2024-01-09 at 13 14 59@2x](https://github.com/BLSQ/iaso/assets/185797/10c1b0cf-12a5-4967-a3a4-a4ac75b026c5)
+
+![Screenshot_2024-01-09-13-11-09-869_com bluesquarehub iaso](https://github.com/BLSQ/iaso/assets/185797/f89ca3ab-0826-4a26-823e-c6526d0afbac)
+

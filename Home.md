@@ -1,4 +1,4 @@
-Iaso is a georegistry and data collection web platform structured around
+IASO is a georegistry and data collection web platform structured around
 trees of organization units (also known a master lists)
 
 The main tasks it allows accomplishing are:
@@ -16,7 +16,7 @@ The main tasks it allows accomplishing are:
 
 Long Intro
 ----------
-Iaso is a platform created to support geo-rich data collection efforts, mainly in public health in
+IASO is a platform created to support geo-rich data collection efforts, mainly in public health in
 emerging countries. The key feature that it supports is that any survey is linked to an organizational
 unit that is part of a canonical hierarchy. Each one of these org. units can have a location and a
 territory. The mobile data collection tool can be used to enrich this hierarchy with additional GPS
@@ -32,10 +32,10 @@ versions of official organisational hierarchies when a canonical one needs to be
 we provide location selection interfaces, multiple levels of audits and an API open to data scientists for analysis
 and mass edits.
 
-Iaso has been created by the company [Bluesquare](https://bluesquarehub.com/), specialised in software and services
+IASO has been created by the company [Bluesquare](https://bluesquarehub.com/), specialised in software and services
 for public health, and has become open source under the MIT License in November 2020.
 
-Iaso is made of a white labeled Android application using Java/Kotlin, reusing large parts of the ODK projects,
+IASO is made of a white labeled Android application using Java/Kotlin, reusing large parts of the ODK projects,
 and a web platform programmed using Python/GeoDjango on top of PostGIS. Frontend is mainly React/Leaflet.
 One of the aims is the ease of integration with other platforms. We already have csv and geopackage imports and
 exports and target easy integration with OSM.

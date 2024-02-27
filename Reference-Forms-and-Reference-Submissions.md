@@ -28,3 +28,8 @@ With a version released after mid January 2024 and the correct feature flags act
 
 ![Screenshot_2024-01-09-13-11-09-869_com bluesquarehub iaso](https://github.com/BLSQ/iaso/assets/185797/f89ca3ab-0826-4a26-823e-c6526d0afbac)
 
+## Automatic creation of change request on upload of a submission for the reference form
+
+You have to set the field `change_request_mode` to CR_MODE_IF_REFERENCE_FORM on a form to turn on automatic creation of a change request on upload of a submission for that reference form. 
+
+This is best used in microplanning settings, where submissions from the planning can then create change requests that are then subject to validation and possibly payments

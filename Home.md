@@ -43,12 +43,12 @@ exports and target easy integration with OSM.
 Structure
 ---------
 
-This repository contains Iaso frontend and backend, respectively in Python Django and JS React. They interact
+This repository contains IASO frontend and backend, respectively in Python Django and JS React. They interact
 via an API implemented via Django rest framework, all data is stored in Postgresql or the media/ directory.
 
 A companion mobile app for Android allow submitting Form and creating org unit.
 
-Form can also be filled in a web interface via the Enketo companion service. Both Iaso and Enketo need to be
+Form can also be filled in a web interface via the Enketo companion service. Both IASO and Enketo need to be
 configured to work together. It is possible to run an Enketo service locally, see Enketo section below.
 
 More documentation on the [Front End](https://github.com/BLSQ/iaso/wiki/Frontend-assets) part

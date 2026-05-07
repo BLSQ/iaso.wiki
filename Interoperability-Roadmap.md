@@ -1,4 +1,4 @@
-# Interoperability roadmap 2023-2024
+# Interoperability roadmap
 
 ### Introduction
 
@@ -21,7 +21,7 @@ REST
 
 ### Interoperability roadmap
 
-1. Currently exploring
+1. Currently exploring (2026)
 
 -  **FHIR**
 
@@ -48,7 +48,7 @@ goal will be to further develop the integration between IASO and DHIS2
 Tracker, to allow the import and export of data linked to individuals. As DHIS2 Tracker has already implemented the FHIR standard, this will ease the process of integrating both softwares.
 
 
-2.  **Long-term (end of 2025 and beyond)**
+2.  **Long-term (end of 2026 and beyond)**
 
 -  **Microplanning**
 

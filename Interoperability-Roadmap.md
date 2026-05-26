@@ -18,25 +18,12 @@ XML
 HTTPS
 CSV
 REST
+FHIR API
 
 ### Interoperability roadmap
 
 1. Currently exploring (2026)
 
--  **FHIR**
-
-In the same context as above, Bluesquare would ensure that IASO is
-compatible with the FHIR standard for health care data exchange. That
-said, IASO is a generic data collection tool, and consequently we can’t
-enforce that collected data always uses a predefined set of fields.
-Consequently, support of FHIR for case management would be made on a
-project basis, and where Bluesquare could help is by providing
-documentation of how to implement some parts of the **FHIR** standard.
-
-On the other hand, IASO is a very complete facility list management
-system and here, there is a very good opportunity to adopt **OHIE**
-facility registry standards. This will be studied by the end of 2025
-and implemented if we can identify a project needing the feature.
 
 - **WHO SMART guidelines**
 
